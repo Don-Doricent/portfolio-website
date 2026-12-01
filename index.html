@@ -1,41 +1,68 @@
 <!doctype html>
 <html lang="en" class="scroll-smooth">
   <head>
+    <!-- Basic SEO -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Donald Doricent | Frontend Web Developer</title>
+
     <meta
       name="description"
-      content="Don Doricent’s portfolio: MERN-stack dev & QA automation specialist. Check out projects, tests, and get in touch."
+      content="Explore frontend development projects and real client websites by Donald Doricent. Specializing in responsive design, HTML, CSS, JavaScript, and React."
     />
-    <meta property="og:title" content="Don Doricent | Web Developer" />
-    <meta property="og:image" content="https://dondoricent.netlify.app/og-image.png" />
 
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <meta name="author" content="Donald Doricent" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#312e81" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dondoricent.netlify.app/" />
+
+    <!-- Social Sharing / Open Graph -->
+    <meta property="og:title" content="Donald Doricent | Frontend Web Developer" />
+    <meta
+      property="og:description"
+      content="Explore my frontend development projects, real client websites, and work with JavaScript, React, and responsive design."
+    />
+    <meta property="og:url" content="https://dondoricent.netlify.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Donald Doricent" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Donald Doricent | Frontend Web Developer" />
+    <meta
+      name="twitter:description"
+      content="Frontend web development, responsive websites, React projects, and real client work."
+    />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="/assets/DD_Icon2.png" />
+    <link rel="apple-touch-icon" href="/assets/DD_Icon2.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800&display=swap"
       rel="stylesheet"
     />
-
-    <title>Donald Doricent’s Portfolio</title>
-    <link rel="icon" type="image/png" href="./assets/DD_Icon2.png" />
-    <link rel="apple-touch-icon" href="./assets/DD_Icon2.png" />
-    <link rel="icon" href="favicon.ico" />
 
     <!-- Devicon -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
     />
-    <!-- Custom fonts -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@700;800&display=swap"
-      rel="stylesheet"
-    />
+
     <!-- Tailwind -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- AOS -->
+
+    <!-- AOS Animation -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
     <!-- Swiper -->
     <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
 
@@ -43,38 +70,41 @@
       .swiper {
         visibility: hidden;
       }
+
       .swiper-initialized {
         visibility: visible;
       }
     </style>
 
-    <!-- Google tag (gtag.js) -->
+    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-BW6NN3XCF9"></script>
+
     <script>
       window.dataLayer = window.dataLayer || [];
+
       function gtag() {
         dataLayer.push(arguments);
       }
+
       gtag('js', new Date());
       gtag('config', 'G-BW6NN3XCF9');
     </script>
 
-    <!-- Social Sharing / Open Graph -->
-    <meta property="og:title" content="Donald Doricent | Web Developer" />
-    <meta
-      property="og:description"
-      content="Web developer building responsive, user-focused websites and digital experiences."
-    />
-    <meta property="og:url" content="https://dondoricent.netlify.app/" />
-    <meta property="og:type" content="website" />
-
-    <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Donald Doricent | Web Developer" />
-    <meta
-      name="twitter:description"
-      content="Web developer building responsive, user-focused websites and digital experiences."
-    />
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Donald Doricent",
+        "url": "https://dondoricent.netlify.app/",
+        "jobTitle": "Frontend Web Developer",
+        "description": "Frontend web developer building responsive websites and web applications using HTML, CSS, JavaScript, and React.",
+        "sameAs": [
+          "https://github.com/Don-Doricent",
+          "https://www.linkedin.com/in/donald-doricent/"
+        ]
+      }
+    </script>
   </head>
 
   <body
